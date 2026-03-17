@@ -1,7 +1,7 @@
 # Book settings
 title:
 author: Development Data Group
-logo: docs/images/logo.png
+logo: docs/images/logobdc.png
 only_build_toc_files: false
 
 repository:
